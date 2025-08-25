@@ -78,7 +78,7 @@ static void DrawBody(Body* body)
 	Vec2 v4 = x + R * Vec2(-h.x,  h.y);
 
 	if (body == bomb)
-		glColor3f(0.4f, 0.9f, 0.4f);
+		glColor3f(0.9f, 0.9f, 0.4f);
 	else
 		glColor3f(0.8f, 0.8f, 0.9f);
 

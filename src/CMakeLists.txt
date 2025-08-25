@@ -1,3 +1,5 @@
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 set(BOX2D_SOURCE_FILES
 	Arbiter.cpp
 	Body.cpp
